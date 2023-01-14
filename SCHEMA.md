@@ -1,0 +1,1 @@
+![image](./spotify8_database_schema.png)
