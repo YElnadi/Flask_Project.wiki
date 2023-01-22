@@ -1,6 +1,6 @@
 ## MVP List
 
-Spoti8 is a Spotify clone designed specifically for artists to share songs and albums with other artists. They can also create public playlists containing music from their favorite artists.<p> 
+Spoti8 is a Spotify clone designed specifically for artists to share songs and albums with other artists. They can also create public playlists containing music from their favorite artists. Finally, users can make their own albums containing their songs.<p> 
 Live site: [Spoti8](https://spotify8-clone-941w.onrender.com/)<p>
 
 
