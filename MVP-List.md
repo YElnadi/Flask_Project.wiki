@@ -1,7 +1,7 @@
 ## MVP List
 
-Spotify8, a Spotify clone, is a website for users to share and listen to music, create playlists, and search for songs, albums, artists, and playlists.<p>
-Live site: [Spotify8](https://spotify8-clone-941w.onrender.com/)<p>
+Spoti8 is a Spotify clone designed specifically for artists to share songs and albums with other artists. They can also create public playlists containing music from their favorite artists.<p> 
+Live site: [Spoti8](https://spotify8-clone-941w.onrender.com/)<p>
 
 
 ## 1. New account creation, log in, log out, and guest/demo login
@@ -17,13 +17,13 @@ Live site: [Spotify8](https://spotify8-clone-941w.onrender.com/)<p>
 
 * Logged in user can add a song.
 * Logged in users can edit and delete their own song.
-* Logged in users can like a song.
+
 
 ## 3. Playlists
 
-* Logged in users can make playlists.
-* Logged in users can edit and delete their own playlists.
-* All users can view and like other on playlists.
+* Logged in users can create playlists.
+* Logged in users can edit their playlists by adding songs and also delete their own playlists.
+* Logged in users can listen to public playlists.
 
 ## 4. Search
 
@@ -32,9 +32,10 @@ Live site: [Spotify8](https://spotify8-clone-941w.onrender.com/)<p>
 ## 5. Continuous Play
 
 * Songs shouldn't play if the user is not logged in.
-* Song should play as you navigate through the pages of the app.
+* Songs should play as you navigate through the pages of the app.
 
 ## 6. Albums
 
-* Users can create new albums and add songs to those albums
-
+* Logged in users can create albums.
+* Logged in users can edit their albums by adding songs and also delete their own albums.
+* Logged in users can listen to public albums.
