@@ -43,19 +43,19 @@
 ### Create Songs
 
 * As a logged in user, I want to be able to post new Songs.
-  * When I'm on the `/new-song` page:
+  * When I'm on the `/albums/${album_id}` page:
     * I can write and submit a new song.
-    * I can attach that song to an artist and an album
+    * I can attach that song to a playlist and an album
 
 ### Viewing Songs
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of Songs.
+* As a logged in user, I want to be able to view a selection of Songs.
   * When I'm on the  `/` page:
-    * I can see albums, plalists, and artists
-    * I can click on these and see the songs or albums associated.
+    * I can see albums, and playlists.
+    * I can click on these and see the songs in the associated playlists or albums.
   * When I'm on the `/<int:album_id>` page:
     * I can view the songs of the album.
-    * I can view the artist of the album and songs
+    * I can view the artist name of the album and songs.
 
   * When I'm on the `/playlists/<int:playlist_id>` page:
     * I can view the songs within the playlist.
@@ -65,14 +65,14 @@
 ### Updating Songs
 
 * As a logged in user, I want to be able to edit my Songs by clicking an Edit button associated with the Song anywhere that Song appears.
-  * When I'm on the `/playlist/<int:playlist_id>` or `/albums/<int:album_id>` pages:
+  * When I'm on the `/albums/<int:album_id>` pages:
     * I can click "Edit" to make permanent changes to the Song I have posted.
-      * So that I can edit the name, album, artist, and song info.
+      * So that I can edit the name of the song.
 
 ### Deleting Songs
 
 * As a logged in user, I want to be able to delete my Songs by clicking a Delete button associated with the Song anywhere that Song appears.
-  * When I'm on the `/playlist/<int:playlist_id>` or `/albums/<int:album_id>` pages:
+  * When I'm on the `/albums/<int:album_id>` pages:
     * I can click "Delete" to permanently delete a Song I have posted.
 
 ## Playlists
@@ -80,7 +80,7 @@
 ### Create Playlists
 
 * As a logged in user, I want to be able to post new Playlists.
-  * When I'm on the `/new-playlist` page:
+  * When I'm on the `/` page:
     * I can make and submit a new playlist.
     * I can attach that song to a playlist
 
@@ -88,7 +88,7 @@
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of Playlists.
   * When I'm on the  `/` page:
-    * I can see playlists on the navigation bar and body.
+    * I can see playlists on the home page.
     * I can click on these and see the songs associated.
 
   * When I'm on the `/playlists/<int:playlist_id>` page:
