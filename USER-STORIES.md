@@ -98,9 +98,9 @@
 
 ### Updating Playlists
 
-* As a logged in user, I want to be able to edit my Playlists by clicking an Edit button associated with the Playist anywhere that Playlist appears.
-  * When I'm on the `/playlist/<int:playlist_id>` or `/albums/<int:album_id>` pages:
-    * I can click "Edit" to make permanent changes to the Playlist I have posted.
+* As a logged in user, I want to be able to edit my Playlists by clicking an Edit button associated with the Playlist anywhere that Playlist appears.
+  * When I'm on the `/albums/<int:album_id>` pages:
+    * I can click "Add song to playlist" to add a song to a user playlist.
       * So that I can change the playlist whenever I like.
 
 ### Deleting Playlists
@@ -113,7 +113,7 @@
 
 ### Searching the App
 
-* As a user, I want to be able to search the app for songs, playlists, albums, and artists associated with a text input.
+* As a user, I want to be able to search the app for songs, playlists, and albums associated with a text input.
 
 ## Continuous Play
 
@@ -125,4 +125,4 @@
 
 ### Creating Albums
 
-* As a logged in user, I want to be able to create an Album and designate the Artist
+* As a logged in user, I want to be able to create an Album from anywhere. 
